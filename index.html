@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Christmas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Snowfall -->
+    <div class="snow-container" id="snowContainer"></div>
+
+    <!-- Christmas Lights -->
+    <div class="lights">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Main Section -->
+    <main class="hero">
+
+        <div class="content">
+
+            <p class="subtitle">THE MOST WONDERFUL TIME OF THE YEAR</p>
+
+            <h1>Merry Christmas!</h1>
+
+            <h2>Let the Magic Begin ✨</h2>
+
+            <p class="description">
+                Christmas is a time for love, joy and sharing.
+                Santa has brought something special just for you!
+            </p>
+
+            <button id="giftButton">
+                Get a Gift 🎁
+            </button>
+
+            <p class="bottom-text">
+                A little surprise is waiting for you...
+            </p>
+
+        </div>
+
+        <!-- Santa Section -->
+        <div class="santa-area" id="santaArea">
+
+            <div class="santa">
+
+                <!-- Santa Illustration -->
+                <svg class="santa-image" viewBox="0 0 260 340"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <!-- Legs -->
+                    <rect x="78" y="255" width="40" height="65"
+                          rx="15" fill="#292b39"/>
+                    <rect x="142" y="255" width="40" height="65"
+                          rx="15" fill="#292b39"/>
+
+                    <!-- Boots -->
+                    <ellipse cx="95" cy="319" rx="33" ry="13"
+                             fill="#171923"/>
+                    <ellipse cx="164" cy="319" rx="33" ry="13"
+                             fill="#171923"/>
+
+                    <!-- Body -->
+                    <path d="M55 145 Q45 135 50 185 L65 270
+                             Q130 295 195 270 L210 185
+                             Q215 135 205 145 Z"
+                          fill="#b82030"/>
+
+                    <!-- White coat border -->
+                    <path d="M58 145 Q130 175 202 145
+                             L205 165 Q130 195 55 165 Z"
+                          fill="#fff1df"/>
+
+                    <!-- Coat center -->
+                    <rect x="124" y="170" width="12" height="95"
+                          fill="#fff1df"/>
+
+                    <!-- Belt -->
+                    <rect x="60" y="230" width="140" height="17"
+                          rx="5" fill="#25242a"/>
+                    <rect x="119" y="226" width="24" height="25"
+                          rx="4" fill="#e6b64d"/>
+
+                    <!-- Head -->
+                    <circle cx="130" cy="112" r="62" fill="#f5c39c"/>
+
+                    <!-- Beard -->
+                    <path d="M73 120 Q55 155 85 190
+                             Q105 222 130 213
+                             Q155 222 175 190
+                             Q205 155 187 120
+                             Q180 175 130 175
+                             Q85 175 73 120"
+                          fill="#fff6e9"/>
+
+                    <!-- Eyes -->
+                    <circle cx="108" cy="112" r="5" fill="#30262a"/>
+                    <circle cx="152" cy="112" r="5" fill="#30262a"/>
+
+                    <!-- Nose -->
+                    <ellipse cx="130" cy="130" rx="11" ry="9"
+                             fill="#e99a84"/>
+
+                    <!-- Hat -->
+                    <path d="M69 85 Q68 15 150 30
+                             Q185 35 195 90
+                             Q130 65 69 85"
+                          fill="#c51f31"/>
+
+                    <!-- Hat fur -->
+                    <ellipse cx="130" cy="83" rx="65" ry="15"
+                             fill="#fff4e8"/>
+
+                    <!-- Hat pompom -->
+                    <circle cx="190" cy="30" r="19" fill="#fff4e8"/>
+
+                    <!-- Arms -->
+                    <path class="left-arm"
+                          d="M62 165 Q25 175 35 225"
+                          stroke="#b82030" stroke-width="28"
+                          stroke-linecap="round" fill="none"/>
+
+                    <path class="right-arm"
+                          d="M198 165 Q235 180 220 220"
+                          stroke="#b82030" stroke-width="28"
+                          stroke-linecap="round" fill="none"/>
+
+                    <!-- Hands -->
+                    <circle cx="35" cy="225" r="16" fill="#f5c39c"/>
+                    <circle cx="220" cy="220" r="16" fill="#f5c39c"/>
+
+                </svg>
+
+                <!-- Gift Bag -->
+                <div class="gift-bag" id="giftBag">
+                    <div class="bag-top"></div>
+                    <div class="bag-body">
+                        <span>🎁</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Flying Gift -->
+            <div class="flying-gift" id="flyingGift">
+                🎁
+            </div>
+
+            <!-- Landed Gift -->
+            <div class="landed-gift" id="landedGift">
+                🎁
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Christmas Trees -->
+    <div class="tree tree-left">🎄</div>
+    <div class="tree tree-right">🎄</div>
+
+    <!-- Gift Message Popup -->
+    <div class="gift-popup" id="giftPopup">
+
+        <div class="popup-content">
+
+            <button class="close-btn" id="closeButton">
+                &times;
+            </button>
+
+            <div class="opened-gift">🎁</div>
+
+            <h2>A Gift From Santa!</h2>
+
+            <p id="giftMessage">
+                Merry Christmas!
+            </p>
+
+            <button id="againButton">
+                Get Another Gift
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
